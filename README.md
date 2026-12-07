@@ -16,14 +16,6 @@ Open to junior positions, internships, and collaborative projects.
 
 ### **Zentic** [Beta](https://zentic-one.vercel.app/) | [Code](https://github.com/RaffyLeong/Zentic)
 
-## Status
-
-**Beta**  Zentic is live and usable, but still evolving. I'm actively adding features based on user feedback.
-Coming soon:
-- More Real property data (currently using sample data)
-- Map view
-- More
-
 ## Why I Built This
 
 I'm a self taught developer with a background in product design. While looking for a place to live, I found myself opening dozens of tabs and making messy notes to compare properties. The tools that existed were either browser extensions or didn't explain *why* one property might be better than another.
