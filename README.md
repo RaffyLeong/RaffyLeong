@@ -14,7 +14,7 @@ Open to junior positions, internships, and collaborative projects.
 
 ## 🚀 Featured Project  - [Portfolio](https://raffyleong.vercel.app/)
 
-### **Zentic(Beta)** [Beta](https://zentic-one.vercel.app/) | [Code](https://github.com/RaffyLeong/Zentic)
+### **Zentic** [Beta](https://zentic-one.vercel.app/) | [Code](https://github.com/RaffyLeong/Zentic)
 
 ## Status
 
